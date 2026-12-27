@@ -5,7 +5,7 @@ description: Download video, audio, subtitles, thumbnails or metadata from a URL
 
 # yt-dlp
 
-Source: https://github.com/yt-dlp/yt-dlp. If `yt-dlp` is missing, run `bash scripts/setup-video-tools.sh yt-dlp`. Sites change often: on an extraction error, first run `uv tool upgrade yt-dlp`.
+Source: https://github.com/yt-dlp/yt-dlp. If `yt-dlp` is missing, run `bash scripts/setup-video-tools.sh yt-dlp` (on Windows: `powershell -ExecutionPolicy Bypass -File scripts/setup-video-tools.ps1 -Only yt-dlp`). Sites change often: on an extraction error, first run `uv tool upgrade yt-dlp`.
 
 ```bash
 yt-dlp -F URL                                   # list formats

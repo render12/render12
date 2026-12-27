@@ -5,7 +5,7 @@ description: Cut, join, resize, reframe, convert, compress, grade, subtitle and 
 
 # FFmpeg
 
-Source: https://github.com/FFmpeg/FFmpeg. If `ffmpeg -version` is missing or older than 9.x, run `bash scripts/setup-video-tools.sh ffmpeg`.
+Source: https://github.com/FFmpeg/FFmpeg. If `ffmpeg -version` is missing or older than 8, run `bash scripts/setup-video-tools.sh ffmpeg` (on Windows: `powershell -ExecutionPolicy Bypass -File scripts/setup-video-tools.ps1 -Only ffmpeg`).
 
 ## Workflow
 

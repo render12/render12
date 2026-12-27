@@ -5,7 +5,7 @@ description: Transcribe speech in a video or audio file to text with word-level 
 
 # WhisperX
 
-Source: https://github.com/m-bain/whisperX. If `whisperx` is missing, run `bash scripts/setup-video-tools.sh whisperx`.
+Source: https://github.com/m-bain/whisperX. If `whisperx` is missing, run `bash scripts/setup-video-tools.sh whisperx` (on Windows: `powershell -ExecutionPolicy Bypass -File scripts/setup-video-tools.ps1 -Only whisperx`).
 
 ```bash
 # CPU (no GPU). Indonesian speech, all output formats

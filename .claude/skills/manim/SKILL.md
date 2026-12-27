@@ -5,7 +5,7 @@ description: Make mathematical and explanatory animations in Python with Manim C
 
 # Manim Community
 
-Source: https://github.com/ManimCommunity/manim. If `manim` is missing, run `bash scripts/setup-video-tools.sh manim`.
+Source: https://github.com/ManimCommunity/manim. If `manim` is missing, run `bash scripts/setup-video-tools.sh manim` (on Windows: `powershell -ExecutionPolicy Bypass -File scripts/setup-video-tools.ps1 -Only manim`).
 
 This is Manim **Community**: `from manim import *`. Do not use ManimGL syntax (`from manimlib import *`, `ShowCreation`, `TextMobject`).
 
